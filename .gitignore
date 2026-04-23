@@ -1,2 +1,5 @@
 
 .codegpt
+vendor/
+.env
+node_modules/
